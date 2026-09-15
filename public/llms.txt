@@ -12,7 +12,7 @@ The name JM stands for Jethmal Master, Ridam's grandfather Jethmal Jain (1932 to
 
 - [Home](https://jm.ridamjain.com/): overview of services, recent work and how Ridam works.
 - [Services](https://jm.ridamjain.com/services): web development, app development, online stores, cloud and deployment, AI applications, WhatsApp and business automation, and the five-step project process.
-- [Work](https://jm.ridamjain.com/work): case studies. Avonplast (B2B manufacturer website, avonplast.in), Rajasthani Store (WooCommerce rescue, rajasthanistore.in), WhatsApp Campaign Manager (open source, https://github.com/ridamnibjia/meta-wa-campaign), Aashirwad and Just Lecture and EarlyEarnly (Android apps on Google Play).
+- [Work](https://jm.ridamjain.com/work): case studies. Avonplast (B2B manufacturer website, avonplast.in), Rajasthani Store (WooCommerce rescue, rajasthanistore.in), Mai Sknn (Shopify store rebuilt as a Next.js site on Cloudflare with WhatsApp checkout, maisknn.com), WhatsApp Campaign Manager (open source, https://github.com/ridamnibjia/meta-wa-campaign), Aashirwad and Just Lecture and EarlyEarnly (Android apps on Google Play).
 - [About](https://jm.ridamjain.com/about): Ridam's experience, technologies, working principles, and the story behind the name.
 - [Blog](https://jm.ridamjain.com/blog): practical guides for business owners on websites, Google listings and WhatsApp.
 - [Contact](https://jm.ridamjain.com/contact): booking link, WhatsApp, email, phone and frequently asked questions.

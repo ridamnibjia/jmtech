@@ -1,5 +1,5 @@
 import Seo from "../components/Seo";
-import { Bullets, CtaBand, ExternalLink, Eyebrow, Lead, Section, Tags } from "../components/ui";
+import { Bullets, CtaBand, ExternalLink, Eyebrow, Lead, Section, Tags, Testimonials } from "../components/ui";
 import { PROJECTS } from "../site";
 
 export function ProjectCard({ p, compact = false }) {
@@ -50,7 +50,7 @@ export default function Work() {
     <>
       <Seo
         title="Work: Websites, Stores, Apps and Tools I Have Built"
-        description="Case studies from JM Technologies: the Avonplast manufacturer website, the Rajasthani Store e-commerce rescue, an open source WhatsApp campaign manager, and Android apps on Google Play."
+        description="Case studies from JM Technologies: the Avonplast manufacturer website, the Rajasthani Store e-commerce rescue, the Mai Sknn store rebuilt off Shopify, an open source WhatsApp campaign manager, and Android apps on Google Play."
       />
       <Section className="pb-8">
         <Eyebrow>Work</Eyebrow>
@@ -66,6 +66,10 @@ export default function Work() {
           <ProjectCard key={p.slug} p={p} />
         ))}
       </div>
+
+      <Section className="pt-0 pb-20 md:pt-0">
+        <Testimonials />
+      </Section>
 
       <CtaBand />
     </>

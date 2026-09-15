@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
-import { ButtonLink, CtaBand, Eyebrow, H2, Lead, Section } from "../components/ui";
+import { ButtonLink, CtaBand, Eyebrow, H2, Lead, Section, Testimonials } from "../components/ui";
 import { AREAS, CONTACT, INITIATIVE, PRINCIPLES, PROJECTS, SERVICES } from "../site";
 import { POSTS, formatDate } from "../blog";
 import { ProjectCard } from "./Work";
@@ -88,6 +88,7 @@ export default function Home() {
             All projects and case studies
           </ButtonLink>
         </div>
+        <Testimonials className="mt-20" />
       </Section>
 
       {/* About teaser */}

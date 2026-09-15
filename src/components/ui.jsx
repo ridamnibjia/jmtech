@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CONTACT } from "../site";
+import { CONTACT, TESTIMONIALS } from "../site";
 
 export function Section({ children, className = "", ...rest }) {
   return (
@@ -43,6 +43,29 @@ export function Bullets({ items, className = "" }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+// Client quotes, exact wording. Renders nothing while the list is empty, and
+// spreads into two columns once there is more than one.
+export function Testimonials({ className = "" }) {
+  if (!TESTIMONIALS.length) return null;
+  return (
+    <div className={className}>
+      <Eyebrow>In their words</Eyebrow>
+      <H2 className="text-2xl md:text-3xl">What clients say</H2>
+      <div className={`mt-8 grid gap-6 ${TESTIMONIALS.length > 1 ? "md:grid-cols-2" : "max-w-3xl"}`}>
+        {TESTIMONIALS.map((t) => (
+          <figure key={t.name} className="rounded-2xl border border-slate-200 bg-white p-7">
+            <blockquote className="text-lg leading-relaxed text-slate-700">&ldquo;{t.quote}&rdquo;</blockquote>
+            <figcaption className="mt-5 text-sm">
+              <span className="font-semibold text-ink">{t.name}</span>
+              <span className="block text-slate-500">{t.role}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
   );
 }
 

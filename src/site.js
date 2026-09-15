@@ -5,6 +5,7 @@ import whatsappImg from "./assets/whatsapp-campaign.webp";
 import justLectureImg from "./assets/just-lecture.webp";
 import aashirwadImg from "./assets/aashirwad.webp";
 import earlyEarnlyImg from "./assets/early-earnly.webp";
+import maisknnImg from "./assets/maisknn.webp";
 
 export const SITE_URL = "https://jm.ridamjain.com";
 export const BRAND = "JM Technologies";
@@ -195,6 +196,25 @@ export const PROJECTS = [
     stack: ["WooCommerce", "WordPress", "PHP", "Elementor", "LiteSpeed", "Shipmozo"],
   },
   {
+    slug: "maisknn",
+    name: "Mai Sknn",
+    kind: "Shopify to Next.js store rebuild",
+    year: "2026",
+    url: "https://maisknn.com",
+    image: maisknnImg,
+    imageAlt: "Mai Sknn storefront homepage with the candle hero banner and product menu",
+    summary:
+      "A handmade soap and candle brand in Bengaluru, moved off Shopify onto a store of its own with WhatsApp checkout.",
+    details: [
+      "Archived the live Shopify store first: 43 products, 73 variants, 20 collections, every image, and 1,235 Judge.me reviews, so nothing was lost when the plan was cancelled.",
+      "Rebuilt as a static Next.js site served by a Cloudflare Worker. There is no database: every product, collection and page is a JSON file, which keeps the running cost close to nothing.",
+      "Admin panel at /admin where the owner edits products, prices, photos and pages. Each save is a commit and the site redeploys itself a couple of minutes later.",
+      "Cart with WhatsApp checkout, because this brand already takes and confirms its orders on chat.",
+      "Every old Shopify URL redirects to its new page, images are served as generated WebP sizes, and the archived reviews still show on the product pages.",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Cloudflare Workers", "GitHub API", "WebP"],
+  },
+  {
     slug: "whatsapp-campaign-manager",
     name: "WhatsApp Campaign Manager",
     kind: "Open source tool",
@@ -262,6 +282,17 @@ export const PROJECTS = [
       "Migrated the existing infrastructure to the cloud and handled the Play Store release.",
     ],
     stack: ["Android", "Node.js", "AWS"],
+  },
+];
+
+// Client words, quoted exactly as they were given.
+export const TESTIMONIALS = [
+  {
+    quote:
+      "Ridam did an incredible job with our website. His patience and dedication throughout the entire process made working with him an absolute breeze. Will surely recommend!",
+    name: "Harshit Kabra",
+    role: "Avonplast PVC (Bangalore) Pvt. Ltd.",
+    project: "avonplast",
   },
 ];
 
