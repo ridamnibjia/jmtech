@@ -10,6 +10,15 @@
         location.replace("https://jm.ridamjain.com" + location.pathname + location.search + location.hash);
       }
     </script>
+    <script>
+      // Theme before first paint: the visitor's choice, else the OS setting.
+      // Without JS the page stays light, which is the default palette.
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("theme") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      } catch (e) {}
+    </script>
     <meta name="theme-color" content="#0F172A" />
     <title>JM Technologies | Web, App, Cloud & AI Development in Pali, Rajasthan</title>
     <meta

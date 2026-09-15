@@ -2,13 +2,51 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Theme palette. Light is the default; the dark block flips each role rather
+   than each element, so no component needs a dark: variant. index.html sets
+   data-theme before paint from localStorage or the OS setting. */
+:root {
+  --c-white: 255 255 255;
+  --c-ink: 15 23 42;
+  --c-sand: 247 246 242;
+  --c-accent: 30 79 216;
+  --c-accent-dark: 23 63 176;
+  --c-accent-soft: 232 238 252;
+  --c-slate-100: 241 245 249;
+  --c-slate-200: 226 232 240;
+  --c-slate-300: 203 213 225;
+  --c-slate-500: 100 116 139;
+  --c-slate-600: 71 85 105;
+  --c-slate-700: 51 65 85;
+  --c-slate-800: 30 41 59;
+  --c-focus: #1e4fd8;
+}
+
+:root[data-theme="dark"] {
+  --c-white: 19 27 43;
+  --c-ink: 232 237 246;
+  --c-sand: 11 18 32;
+  --c-accent: 138 176 255;
+  --c-accent-dark: 169 196 255;
+  --c-accent-soft: 28 42 74;
+  --c-slate-100: 26 35 51;
+  --c-slate-200: 38 48 67;
+  --c-slate-300: 71 85 105;
+  --c-slate-500: 142 154 173;
+  --c-slate-600: 169 180 198;
+  --c-slate-700: 195 204 218;
+  --c-slate-800: 203 213 225;
+  --c-focus: #8ab0ff;
+}
+
 html {
+  background-color: rgb(var(--c-sand));
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
 }
 
 :focus-visible {
-  outline: 2px solid #1e4fd8;
+  outline: 2px solid var(--c-focus);
   outline-offset: 2px;
 }
 
