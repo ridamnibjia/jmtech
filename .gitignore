@@ -24,3 +24,9 @@ yarn-debug.log*
 yarn-error.log*
 .playwright-mcp
 /build-ssr
+
+# Marketing flyers (large renders and fonts, kept local)
+flyers/
+
+# Wrangler cache (contains Cloudflare account details)
+.wrangler/
