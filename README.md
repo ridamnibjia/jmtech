@@ -54,4 +54,4 @@ npm run build      # production build in build/
 npm run deploy     # build and upload to Cloudflare Pages (needs `wrangler login`)
 ```
 
-Pushing to `main` on GitHub also triggers a Cloudflare Pages build (Node 22, see `.node-version`).
+Pushing to `main` on GitHub also triggers a Cloudflare Pages build (Node 24, see `.node-version`).
